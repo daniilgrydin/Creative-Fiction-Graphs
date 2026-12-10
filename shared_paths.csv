@@ -1,0 +1,95 @@
+path,number_of_nodes,number_of_graphs,graph_files
+ike → mi,2,3,clock-bee-guy.gml; lighthouse.gml; underground-bus.gml
+ike → tawa,2,2,clock-bee-guy.gml; lighthouse.gml
+ilo ← tawa,2,2,breathing-stone.gml; underground-bus.gml
+jan → jo,2,2,eldritch-form.gml; underground-bus.gml
+jan ← mute,2,3,breathing-stone.gml; eldritch-form.gml; lighthouse.gml
+jan → nasa,2,2,eldritch-form.gml; underground-bus.gml
+jan → pona,2,3,breathing-stone.gml; lenore.gml; lighthouse.gml
+jan → tomo,2,4,breathing-stone.gml; eldritch-form.gml; lighthouse.gml; underground-bus.gml
+jo → tomo,2,2,eldritch-form.gml; underground-bus.gml
+lukin ← mi,2,3,clock-bee-guy.gml; lighthouse.gml; underground-bus.gml
+lukin → mi,2,2,eldritch-form.gml; underground-bus.gml
+lupa ← tawa,2,2,eldritch-form.gml; underground-bus.gml
+mi ← moli,2,2,clock-bee-guy.gml; lighthouse.gml
+mi ← pona,2,3,breathing-stone.gml; clock-bee-guy.gml; lighthouse.gml
+mi → sitelen,2,2,clock-bee-guy.gml; eldritch-form.gml
+mi → tawa,2,5,breathing-stone.gml; clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml; underground-bus.gml
+mi → tomo,2,4,breathing-stone.gml; clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+mute → tomo,2,3,breathing-stone.gml; lenore.gml; underground-bus.gml
+sewi → tomo,2,3,breathing-stone.gml; lighthouse.gml; underground-bus.gml
+sinpin ← tawa,2,2,clock-bee-guy.gml; underground-bus.gml
+suli → tomo,2,2,breathing-stone.gml; lenore.gml
+tawa → tomo,2,3,clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+tomo ← tomo,2,2,breathing-stone.gml; eldritch-form.gml
+ike → mi → lukin,3,3,clock-bee-guy.gml; lighthouse.gml; underground-bus.gml
+ike → mi ← moli,3,2,clock-bee-guy.gml; lighthouse.gml
+ike → mi ← pona,3,2,clock-bee-guy.gml; lighthouse.gml
+ike → mi → tawa,3,3,clock-bee-guy.gml; lighthouse.gml; underground-bus.gml
+ike → mi → tomo,3,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi,3,2,clock-bee-guy.gml; lighthouse.gml
+jan → jo → tomo,3,2,eldritch-form.gml; underground-bus.gml
+jan → pona → mi,3,2,breathing-stone.gml; lighthouse.gml
+jan → tomo ← jo,3,2,eldritch-form.gml; underground-bus.gml
+jan → tomo ← mi,3,2,eldritch-form.gml; lighthouse.gml
+lukin ← mi ← moli,3,2,clock-bee-guy.gml; lighthouse.gml
+lukin ← mi ← pona,3,2,clock-bee-guy.gml; lighthouse.gml
+lukin ← mi → tawa,3,3,clock-bee-guy.gml; lighthouse.gml; underground-bus.gml
+lukin → mi → tawa,3,2,eldritch-form.gml; underground-bus.gml
+lukin ← mi → tomo,3,2,clock-bee-guy.gml; lighthouse.gml
+lupa ← tawa ← mi,3,2,eldritch-form.gml; underground-bus.gml
+mi ← ike → tawa,3,2,clock-bee-guy.gml; lighthouse.gml
+mi → tawa → sinpin,3,2,clock-bee-guy.gml; underground-bus.gml
+mi → tawa → tomo,3,3,clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+mi → tomo ← tawa,3,2,clock-bee-guy.gml; lighthouse.gml
+mi → tomo → tomo,3,2,breathing-stone.gml; eldritch-form.gml
+moli → mi ← pona,3,2,clock-bee-guy.gml; lighthouse.gml
+moli → mi → tawa,3,2,clock-bee-guy.gml; lighthouse.gml
+moli → mi → tomo,3,2,clock-bee-guy.gml; lighthouse.gml
+mute → jan → tomo,3,3,breathing-stone.gml; eldritch-form.gml; lighthouse.gml
+mute → tomo ← suli,3,2,breathing-stone.gml; lenore.gml
+nasa ← jan → tomo,3,2,eldritch-form.gml; underground-bus.gml
+pona → mi → tawa,3,3,breathing-stone.gml; clock-bee-guy.gml; lighthouse.gml
+pona → mi → tomo,3,3,breathing-stone.gml; clock-bee-guy.gml; lighthouse.gml
+sitelen ← mi → tawa,3,2,clock-bee-guy.gml; eldritch-form.gml
+sitelen ← mi → tomo,3,2,clock-bee-guy.gml; eldritch-form.gml
+tawa ← mi → tawa,3,3,clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+tawa ← mi → tomo,3,4,breathing-stone.gml; clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+ike → mi → tawa → sinpin,4,2,clock-bee-guy.gml; underground-bus.gml
+ike → mi → tawa → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → mi → tomo ← tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi → lukin,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi ← moli,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi ← pona,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi → tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+ike → tawa ← mi → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+jan → jo → tomo ← jan,4,2,eldritch-form.gml; underground-bus.gml
+jan → pona → mi → tawa,4,2,breathing-stone.gml; lighthouse.gml
+jan → pona → mi → tomo,4,2,breathing-stone.gml; lighthouse.gml
+jan → tomo ← mi → tawa,4,2,eldritch-form.gml; lighthouse.gml
+jo → tomo ← jan → nasa,4,2,eldritch-form.gml; underground-bus.gml
+lukin ← mi ← ike → tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+lukin → mi → tawa → lupa,4,2,eldritch-form.gml; underground-bus.gml
+lukin ← mi → tawa → sinpin,4,2,clock-bee-guy.gml; underground-bus.gml
+lukin ← mi → tawa → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+lukin ← mi → tomo ← tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+mi → tomo ← jan ← mute,4,2,eldritch-form.gml; lighthouse.gml
+moli → mi ← ike → tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+moli → mi → tawa → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+moli → mi → tomo ← tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+pona → mi ← ike → tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+pona → mi → tawa → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+pona → mi → tomo ← tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+sitelen ← mi → tawa → tomo,4,2,clock-bee-guy.gml; eldritch-form.gml
+tawa ← ike → mi → tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+tawa ← ike → mi → tomo,4,2,clock-bee-guy.gml; lighthouse.gml
+tawa ← mi → tawa → tomo,4,3,clock-bee-guy.gml; eldritch-form.gml; lighthouse.gml
+tawa ← mi → tomo ← tawa,4,2,clock-bee-guy.gml; lighthouse.gml
+tawa ← mi → tomo → tomo,4,2,breathing-stone.gml; eldritch-form.gml
+tomo ← mi → tawa → tomo,4,2,eldritch-form.gml; lighthouse.gml
+ike → tawa ← mi → tawa → tomo,5,2,clock-bee-guy.gml; lighthouse.gml
+jan → jo → tomo ← jan → nasa,5,2,eldritch-form.gml; underground-bus.gml
+jan → tomo ← mi → tawa → tomo,5,2,eldritch-form.gml; lighthouse.gml
+mute → jan → tomo ← mi → tawa,5,2,eldritch-form.gml; lighthouse.gml
+tawa ← ike → mi → tawa → tomo,5,2,clock-bee-guy.gml; lighthouse.gml
+mute → jan → tomo ← mi → tawa → tomo,6,2,eldritch-form.gml; lighthouse.gml
